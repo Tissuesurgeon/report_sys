@@ -1,0 +1,402 @@
+[
+  {
+    "id": "s01",
+    "sortOrder": 1,
+    "commandId": "paga",
+    "name": "Amuntanga Sirigu Hill",
+    "cabinNo": "41",
+    "serialNo": "230093"
+  },
+  {
+    "id": "s02",
+    "sortOrder": 2,
+    "commandId": "paga",
+    "name": "Gware Paga Border",
+    "cabinNo": "23",
+    "serialNo": "230044"
+  },
+  {
+    "id": "s03",
+    "sortOrder": 3,
+    "commandId": "paga",
+    "name": "Pindai",
+    "cabinNo": "47",
+    "serialNo": "230103"
+  },
+  {
+    "id": "s04",
+    "sortOrder": 4,
+    "commandId": "zebilla",
+    "name": "Widnaba",
+    "cabinNo": "39",
+    "serialNo": "230091"
+  },
+  {
+    "id": "s05",
+    "sortOrder": 5,
+    "commandId": "zebilla",
+    "name": "Gatuse",
+    "cabinNo": "15",
+    "serialNo": "230018"
+  },
+  {
+    "id": "s06",
+    "sortOrder": 6,
+    "commandId": "zebilla",
+    "name": "Sapelliga",
+    "cabinNo": "20",
+    "serialNo": "230097"
+  },
+  {
+    "id": "s07",
+    "sortOrder": 7,
+    "commandId": "mognori",
+    "name": "Bansi Bin 01",
+    "cabinNo": "19",
+    "serialNo": "230026"
+  },
+  {
+    "id": "s08",
+    "sortOrder": 8,
+    "commandId": "mognori",
+    "name": "Goumakotari",
+    "cabinNo": "16",
+    "serialNo": "230019"
+  },
+  {
+    "id": "s09",
+    "sortOrder": 9,
+    "commandId": "kulungugu",
+    "name": "Chimota",
+    "cabinNo": "30",
+    "serialNo": "230162"
+  },
+  {
+    "id": "s10",
+    "sortOrder": 10,
+    "commandId": "kulungugu",
+    "name": "Cinkom",
+    "cabinNo": "22",
+    "serialNo": "230029"
+  },
+  {
+    "id": "s11",
+    "sortOrder": 11,
+    "commandId": "kulungugu",
+    "name": "Gambrugu",
+    "cabinNo": "29",
+    "serialNo": "230054"
+  },
+  {
+    "id": "s12",
+    "sortOrder": 12,
+    "commandId": "pulimakom",
+    "name": "Widana Bimpela",
+    "cabinNo": "21",
+    "serialNo": "230028"
+  },
+  {
+    "id": "s13",
+    "sortOrder": 13,
+    "commandId": "pulimakom",
+    "name": "Pulimakom Point 2",
+    "cabinNo": "36",
+    "serialNo": "230083"
+  },
+  {
+    "id": "s14",
+    "sortOrder": 14,
+    "commandId": "pulimakom",
+    "name": "Kongo Nadjoiu",
+    "cabinNo": "43",
+    "serialNo": "230099"
+  },
+  {
+    "id": "s15",
+    "sortOrder": 15,
+    "commandId": "pulimakom",
+    "name": "Woriyanga",
+    "cabinNo": "37",
+    "serialNo": "230084"
+  },
+  {
+    "id": "s16",
+    "sortOrder": 16,
+    "commandId": "pulimakom",
+    "name": "Tambalong",
+    "cabinNo": "18",
+    "serialNo": "230021"
+  },
+  {
+    "id": "s17",
+    "sortOrder": 17,
+    "commandId": "bunkprugu",
+    "name": "Mambabga",
+    "cabinNo": "38",
+    "serialNo": "230085"
+  },
+  {
+    "id": "s18",
+    "sortOrder": 18,
+    "commandId": "bunkprugu",
+    "name": "Gbadoug",
+    "cabinNo": "24",
+    "serialNo": "230045"
+  },
+  {
+    "id": "s19",
+    "sortOrder": 19,
+    "commandId": "bunkprugu",
+    "name": "Pagnatik",
+    "cabinNo": "01",
+    "serialNo": null
+  },
+  {
+    "id": "s20",
+    "sortOrder": 20,
+    "commandId": "bunkprugu",
+    "name": "Kingkango",
+    "cabinNo": "28",
+    "serialNo": "230053"
+  },
+  {
+    "id": "s21",
+    "sortOrder": 21,
+    "commandId": "wonjuga",
+    "name": "Bukasu Hill 02",
+    "cabinNo": "03",
+    "serialNo": "220084"
+  },
+  {
+    "id": "s22",
+    "sortOrder": 22,
+    "commandId": "wonjuga",
+    "name": "Wenchiki",
+    "cabinNo": "07",
+    "serialNo": "220132"
+  },
+  {
+    "id": "s23",
+    "sortOrder": 23,
+    "commandId": "wonjuga",
+    "name": "Yorgu",
+    "cabinNo": "05",
+    "serialNo": "220086"
+  },
+  {
+    "id": "s24",
+    "sortOrder": 24,
+    "commandId": "wonjuga",
+    "name": "Tinchango Fishing Camp",
+    "cabinNo": "06",
+    "serialNo": "220087"
+  },
+  {
+    "id": "s25",
+    "sortOrder": 25,
+    "commandId": "saboba",
+    "name": "Kumateer",
+    "cabinNo": "10",
+    "serialNo": "220135"
+  },
+  {
+    "id": "s26",
+    "sortOrder": 26,
+    "commandId": "saboba",
+    "name": "Boakolyn",
+    "cabinNo": "09",
+    "serialNo": "220134"
+  },
+  {
+    "id": "s27",
+    "sortOrder": 27,
+    "commandId": "saboba",
+    "name": "Boagban",
+    "cabinNo": "50",
+    "serialNo": "230106"
+  },
+  {
+    "id": "s28",
+    "sortOrder": 28,
+    "commandId": "saboba",
+    "name": "Kpalba",
+    "cabinNo": "08",
+    "serialNo": "220133"
+  },
+  {
+    "id": "s29",
+    "sortOrder": 29,
+    "commandId": "tatale",
+    "name": "Sheini",
+    "cabinNo": "31",
+    "serialNo": "230068"
+  },
+  {
+    "id": "s30",
+    "sortOrder": 30,
+    "commandId": "tatale",
+    "name": "Bitchabe Top",
+    "cabinNo": "17",
+    "serialNo": "230020"
+  },
+  {
+    "id": "s31",
+    "sortOrder": 31,
+    "commandId": "tatale",
+    "name": "Sanguli",
+    "cabinNo": "04",
+    "serialNo": "220085"
+  },
+  {
+    "id": "s32",
+    "sortOrder": 32,
+    "commandId": "tatale",
+    "name": "Nantchamba",
+    "cabinNo": "49",
+    "serialNo": "230105"
+  },
+  {
+    "id": "s33",
+    "sortOrder": 33,
+    "commandId": "wechia",
+    "name": "Dabo",
+    "cabinNo": "27",
+    "serialNo": "230052"
+  },
+  {
+    "id": "s34",
+    "sortOrder": 34,
+    "commandId": "nadowli-kaleo",
+    "name": "Saan",
+    "cabinNo": "33",
+    "serialNo": "230070"
+  },
+  {
+    "id": "s35",
+    "sortOrder": 35,
+    "commandId": "lawra",
+    "name": "Dipke",
+    "cabinNo": "34",
+    "serialNo": "230071"
+  },
+  {
+    "id": "s36",
+    "sortOrder": 36,
+    "commandId": "nandom",
+    "name": "Kokoligu Gbarakuri",
+    "cabinNo": "32",
+    "serialNo": "230069"
+  },
+  {
+    "id": "s37",
+    "sortOrder": 37,
+    "commandId": "hamile",
+    "name": "Hamile Border Post",
+    "cabinNo": "02",
+    "serialNo": null
+  },
+  {
+    "id": "s38",
+    "sortOrder": 38,
+    "commandId": "hamile",
+    "name": "Beat 4",
+    "cabinNo": "48",
+    "serialNo": "230104"
+  },
+  {
+    "id": "s39",
+    "sortOrder": 39,
+    "commandId": "hamile",
+    "name": "Fielmuo",
+    "cabinNo": "45",
+    "serialNo": "230101"
+  },
+  {
+    "id": "s40",
+    "sortOrder": 40,
+    "commandId": "tumu",
+    "name": "Gwollu",
+    "cabinNo": "26",
+    "serialNo": "230047"
+  },
+  {
+    "id": "s41",
+    "sortOrder": 41,
+    "commandId": "tumu",
+    "name": "Tumu Border Post",
+    "cabinNo": "46",
+    "serialNo": "230102"
+  },
+  {
+    "id": "s42",
+    "sortOrder": 42,
+    "commandId": "sawla-tuna-kalba",
+    "name": "Sarru",
+    "cabinNo": "13",
+    "serialNo": "220160"
+  },
+  {
+    "id": "s43",
+    "sortOrder": 43,
+    "commandId": "bole",
+    "name": "Nsunua (Jentige)",
+    "cabinNo": "11",
+    "serialNo": "220158"
+  },
+  {
+    "id": "s44",
+    "sortOrder": 44,
+    "commandId": "bole",
+    "name": "Chache",
+    "cabinNo": "14",
+    "serialNo": "220161"
+  },
+  {
+    "id": "s45",
+    "sortOrder": 45,
+    "commandId": "tamale",
+    "name": "NSB Tamale",
+    "cabinNo": "12",
+    "serialNo": "220159"
+  },
+  {
+    "id": "s46",
+    "sortOrder": 46,
+    "commandId": "namoo",
+    "name": "Awissi Central (Big Tree)",
+    "cabinNo": "42",
+    "serialNo": "230094"
+  },
+  {
+    "id": "s47",
+    "sortOrder": 47,
+    "commandId": "namoo",
+    "name": "Sikabisi Bongo - 1",
+    "cabinNo": "25",
+    "serialNo": "230046"
+  },
+  {
+    "id": "s48",
+    "sortOrder": 48,
+    "commandId": "namoo",
+    "name": "Namoo Border Post",
+    "cabinNo": "40",
+    "serialNo": "230092"
+  },
+  {
+    "id": "s49",
+    "sortOrder": 49,
+    "commandId": "namoo",
+    "name": "Vuvuu",
+    "cabinNo": "40",
+    "serialNo": "230092"
+  },
+  {
+    "id": "s50",
+    "sortOrder": 50,
+    "commandId": "namoo",
+    "name": "Tagayili",
+    "cabinNo": "40",
+    "serialNo": "230092"
+  }
+]

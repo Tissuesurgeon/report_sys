@@ -1,0 +1,65 @@
+[
+  {
+    "id": "t4d",
+    "shortLabel": "T4D",
+    "name": "Terra 4D",
+    "tilePosition": 1,
+    "expectedQty": 50
+  },
+  {
+    "id": "ecl",
+    "shortLabel": "ECL",
+    "name": "Eclipse Camera (Infiniti-Optics) or Axis Camera",
+    "tilePosition": 2,
+    "expectedQty": 45
+  },
+  {
+    "id": "tr1",
+    "shortLabel": "TR1",
+    "name": "Triton Camera (Infiniti-Optics) (1)",
+    "tilePosition": 3,
+    "expectedQty": 45
+  },
+  {
+    "id": "tr2",
+    "shortLabel": "TR2",
+    "name": "Triton Camera (Infiniti-Optics) (2)",
+    "tilePosition": 4,
+    "expectedQty": 45
+  },
+  {
+    "id": "cmp",
+    "shortLabel": "CMP",
+    "name": "Compressor PC",
+    "tilePosition": 5,
+    "expectedQty": 45
+  },
+  {
+    "id": "rpl",
+    "shortLabel": "RPL",
+    "name": "Replay PC",
+    "tilePosition": 6,
+    "expectedQty": 45
+  },
+  {
+    "id": "stl",
+    "shortLabel": "STL",
+    "name": "Starlink Standard",
+    "tilePosition": 7,
+    "expectedQty": 45
+  },
+  {
+    "id": "imsi",
+    "shortLabel": "IMSI",
+    "name": "IMSI",
+    "tilePosition": 8,
+    "expectedQty": 45
+  },
+  {
+    "id": "elec",
+    "shortLabel": "PWR",
+    "name": "Electricity",
+    "tilePosition": 9,
+    "expectedQty": 45
+  }
+]

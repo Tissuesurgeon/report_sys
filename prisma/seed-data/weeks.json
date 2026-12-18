@@ -1,0 +1,58 @@
+[
+  {
+    "weekStart": "2026-11-02",
+    "weekEnd": "2026-11-06",
+    "isoWeek": 45,
+    "sourceSheet": "NOV 26",
+    "sourceDate": "2026-11-03",
+    "statusKey": "working"
+  },
+  {
+    "weekStart": "2026-11-09",
+    "weekEnd": "2026-11-13",
+    "isoWeek": 46,
+    "sourceSheet": "NOV 26",
+    "sourceDate": "2026-11-10",
+    "statusKey": "working"
+  },
+  {
+    "weekStart": "2026-11-16",
+    "weekEnd": "2026-11-20",
+    "isoWeek": 47,
+    "sourceSheet": "NOV 26",
+    "sourceDate": "2026-11-17",
+    "statusKey": "working"
+  },
+  {
+    "weekStart": "2026-11-23",
+    "weekEnd": "2026-11-27",
+    "isoWeek": 48,
+    "sourceSheet": "NOV 26",
+    "sourceDate": "2026-11-24",
+    "statusKey": "working"
+  },
+  {
+    "weekStart": "2026-11-30",
+    "weekEnd": "2026-12-04",
+    "isoWeek": 49,
+    "sourceSheet": "DEC 26",
+    "sourceDate": "2026-12-01",
+    "statusKey": "working"
+  },
+  {
+    "weekStart": "2026-12-07",
+    "weekEnd": "2026-12-11",
+    "isoWeek": 50,
+    "sourceSheet": "DEC 26",
+    "sourceDate": "2026-12-08",
+    "statusKey": "working"
+  },
+  {
+    "weekStart": "2026-12-14",
+    "weekEnd": "2026-12-18",
+    "isoWeek": 51,
+    "sourceSheet": "DEC 26",
+    "sourceDate": "2026-12-15",
+    "statusKey": "working"
+  }
+]

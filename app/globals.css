@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #14171b;
+  --top: #0d0f12;
+  --card: #1d2126;
+  --card-2: #23282e;
+  --ink: #ece6da;
+  --mute: #9a9385;
+  --line: #2e343b;
+  --lat: #d9703f;
+  --ok: #3a9a6e;
+  --ok-text: #6fd0a0;
+  --bad: #e0463e;
+  --bad-text: #ff7a72;
+  --rep: #e8a92a;
+  --rep-text: #f2c25c;
+  --rep-ink: #2a1c00;
+  --unset: #4a5059;
+  /* Status surfaces: faults are loud, "working" recedes (exception-first board). */
+  --ok-soft: color-mix(in oklab, var(--ok) 24%, var(--card));
+  --ok-edge: color-mix(in oklab, var(--ok) 55%, var(--card));
+  --bad-soft: color-mix(in oklab, var(--bad) 16%, var(--card));
+  --rep-soft: color-mix(in oklab, var(--rep) 14%, var(--card));
+  --ease-out: cubic-bezier(0.25, 1, 0.5, 1); /* ease-out-quart */
+  /* z-index scale */
+  --z-sticky: 20; --z-dropdown: 30; --z-sheet: 40; --z-modal: 50; --z-toast: 60;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-top: var(--top);
+  --color-card: var(--card);
+  --color-card-2: var(--card-2);
+  --color-ink: var(--ink);
+  --color-mute: var(--mute);
+  --color-line: var(--line);
+  --color-lat: var(--lat);
+  --color-ok: var(--ok);
+  --color-ok-text: var(--ok-text);
+  --color-bad: var(--bad);
+  --color-bad-text: var(--bad-text);
+  --color-rep: var(--rep);
+  --color-rep-text: var(--rep-text);
+  --color-rep-ink: var(--rep-ink);
+  --color-unset: var(--unset);
+  --color-ok-soft: var(--ok-soft);
+  --color-bad-soft: var(--bad-soft);
+  --color-rep-soft: var(--rep-soft);
+  --font-sans: var(--font-barlow), system-ui, sans-serif;
+  --font-cond: var(--font-barlow-condensed), var(--font-barlow), system-ui, sans-serif;
+  --breakpoint-tab: 700px;
+}
+
+html, body {
+  background: var(--bg);
+  color: var(--ink);
+}
+body {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--lat);
+  outline-offset: 2px;
+}
+
+@layer components {
+/* Condensed label type: headings, numbers, labels, tabs, buttons. Never wraps. */
+.cond { font-family: var(--font-cond); white-space: nowrap; }
+h1, h2, h3, button, .btn, .pill, .tab { font-family: var(--font-cond); white-space: nowrap; }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .4rem;
+  min-height: 40px; padding: 0 14px; border-radius: 9px; border: 1px solid var(--line);
+  background: var(--card); color: var(--ink); font-weight: 500; font-size: 15px; letter-spacing: .02em;
+  cursor: pointer;
+  transition: background-color 150ms var(--ease-out), border-color 150ms var(--ease-out), color 150ms var(--ease-out), transform 100ms var(--ease-out);
+}
+.btn:hover:not(:disabled) { background: var(--card-2); border-color: #3a414a; }
+.btn:active:not(:disabled) { transform: translateY(1px); }
+.btn:disabled { opacity: .45; cursor: not-allowed; }
+.btn-primary { background: var(--lat); border-color: var(--lat); color: #1a0d05; font-weight: 700; }
+.btn-primary:hover:not(:disabled) { background: #e27e4e; border-color: #e27e4e; }
+/* Disabled primary goes neutral instead of a muddy half-transparent orange. */
+.btn-primary:disabled { opacity: 1; background: var(--card-2); border-color: var(--line); color: var(--mute); }
+.btn-danger { color: var(--bad-text); }
+
+.input {
+  min-height: 40px; width: 100%; padding: 0 12px; border-radius: 9px;
+  border: 1px solid var(--line); background: var(--top); color: var(--ink); font-size: 15px;
+}
+.input:focus { outline: 2px solid var(--lat); outline-offset: 0; border-color: transparent; }
+textarea.input { padding: 8px 12px; min-height: 72px; }
+
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 13px; }
+.eyebrow { font-size: 13px; color: var(--lat); font-family: var(--font-cond); font-weight: 500; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+
+.pill { display: inline-flex; align-items: center; gap: .35rem; padding: 2px 9px; border-radius: 999px; font-size: 13px; font-weight: 500; }
+
+/* Status squares. Each state differs by fill, lightness AND pattern, not hue alone (WCAG 1.4.1):
+   1 = soft tint · -1 = solid red · 0 = hatched amber · not set = dashed outline. */
+.sq {
+  border-radius: 6px; border: 1px solid transparent; font-family: var(--font-cond); font-weight: 700;
+  display: flex; align-items: center; justify-content: center; white-space: nowrap; letter-spacing: .03em;
+  transition: background-color 150ms var(--ease-out), border-color 150ms var(--ease-out), color 150ms var(--ease-out), transform 120ms var(--ease-out);
+}
+button.sq:not(:disabled) { cursor: pointer; }
+button.sq:not(:disabled):hover { filter: brightness(1.12); }
+button.sq:not(:disabled):active { transform: scale(.93); }
+.v-1 { background: var(--ok-soft); border-color: var(--ok-edge); color: var(--ok-text); }
+.v--1 {
+  background: var(--bad); border-color: var(--bad); color: #fff;
+  text-decoration: line-through; text-decoration-thickness: 2px; text-decoration-color: rgba(255,255,255,.85);
+}
+.v-0 {
+  background: repeating-linear-gradient(135deg, var(--rep) 0 5px, #d0921c 5px 8px);
+  border-color: var(--rep); color: var(--rep-ink);
+}
+.v-null { background: transparent; border: 1px dashed var(--unset); color: var(--mute); font-weight: 500; }
+
+/* Tile with at least one fault */
+.tile-fault { border-color: color-mix(in oklab, var(--bad) 55%, var(--line)); }
+
+.clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+}
+
+@layer components {
+  @media (max-width: 699px) {
+    .btn, .input { min-height: 44px; }
+  }
+}
+
+/* Motion: state feedback only. */
+@keyframes rise-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes sheet-in { from { transform: translateY(100%); } to { transform: none; } }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+.anim-rise { animation: rise-in 220ms var(--ease-out) both; }
+.anim-fade { animation: fade-in 180ms var(--ease-out) both; }
+@media (max-width: 699px) { .anim-sheet { animation: sheet-in 260ms var(--ease-out) both; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 1ms !important; animation-iteration-count: 1 !important; transition-duration: 1ms !important; }
+}

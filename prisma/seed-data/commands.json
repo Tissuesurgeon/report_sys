@@ -1,0 +1,97 @@
+[
+  {
+    "id": "paga",
+    "name": "Paga",
+    "sortOrder": 1
+  },
+  {
+    "id": "zebilla",
+    "name": "Zebilla",
+    "sortOrder": 2
+  },
+  {
+    "id": "mognori",
+    "name": "Mognori",
+    "sortOrder": 3
+  },
+  {
+    "id": "kulungugu",
+    "name": "Kulungugu",
+    "sortOrder": 4
+  },
+  {
+    "id": "pulimakom",
+    "name": "Pulimakom",
+    "sortOrder": 5
+  },
+  {
+    "id": "bunkprugu",
+    "name": "Bunkprugu",
+    "sortOrder": 6
+  },
+  {
+    "id": "wonjuga",
+    "name": "Wonjuga",
+    "sortOrder": 7
+  },
+  {
+    "id": "saboba",
+    "name": "Saboba",
+    "sortOrder": 8
+  },
+  {
+    "id": "tatale",
+    "name": "Tatale",
+    "sortOrder": 9
+  },
+  {
+    "id": "wechia",
+    "name": "Wechia",
+    "sortOrder": 10
+  },
+  {
+    "id": "nadowli-kaleo",
+    "name": "Nadowli / Kaleo",
+    "sortOrder": 11
+  },
+  {
+    "id": "lawra",
+    "name": "Lawra",
+    "sortOrder": 12
+  },
+  {
+    "id": "nandom",
+    "name": "Nandom",
+    "sortOrder": 13
+  },
+  {
+    "id": "hamile",
+    "name": "Hamile",
+    "sortOrder": 14
+  },
+  {
+    "id": "tumu",
+    "name": "Tumu",
+    "sortOrder": 15
+  },
+  {
+    "id": "sawla-tuna-kalba",
+    "name": "Sawla Tuna Kalba",
+    "sortOrder": 16
+  },
+  {
+    "id": "bole",
+    "name": "Bole",
+    "sortOrder": 17
+  },
+  {
+    "id": "tamale",
+    "name": "Tamale",
+    "sortOrder": 18
+  },
+  {
+    "id": "namoo",
+    "name": "Namoo",
+    "sortOrder": 19
+  }
+]

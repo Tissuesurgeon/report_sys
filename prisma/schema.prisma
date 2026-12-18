@@ -1,0 +1,94 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Command {
+  id        String @id // slug, e.g. "paga"
+  name      String @unique
+  sortOrder Int
+  sites     Site[]
+}
+
+model Site {
+  id        String        @id // "s01".."s50" for seeded sites; cuid for new ones
+  commandId String
+  command   Command       @relation(fields: [commandId], references: [id])
+  name      String
+  cabinNo   String // text, keeps leading zeros ("01")
+  serialNo  String? // null when missing
+  sortOrder Int
+  active    Boolean       @default(true)
+  createdAt DateTime      @default(now())
+  updatedAt DateTime      @updatedAt
+  entries   StatusEntry[]
+  visits    SiteVisit[]
+}
+
+model EquipmentItem {
+  id           String        @id
+  shortLabel   String
+  name         String
+  tilePosition Int
+  expectedQty  Int?
+  active       Boolean       @default(true)
+  entries      StatusEntry[]
+}
+
+model Week {
+  id         String        @id @default(cuid())
+  weekStart  DateTime      @unique
+  weekEnd    DateTime
+  isoYear    Int
+  isoWeek    Int
+  statusKey  String        @default("working")
+  source     String        @default("app")
+  sourceDate DateTime?
+  createdAt  DateTime      @default(now())
+  updatedAt  DateTime      @updatedAt
+  entries    StatusEntry[]
+  visits     SiteVisit[]
+  saves      SaveEvent[]
+}
+
+model StatusEntry {
+  id        String        @id @default(cuid())
+  weekId    String
+  siteId    String
+  itemId    String
+  value     Int // -1 | 0 | 1 (CHECK constraint in migration)
+  updatedAt DateTime      @updatedAt
+  week      Week          @relation(fields: [weekId], references: [id], onDelete: Cascade)
+  site      Site          @relation(fields: [siteId], references: [id])
+  item      EquipmentItem @relation(fields: [itemId], references: [id])
+
+  @@unique([weekId, siteId, itemId])
+}
+
+model SiteVisit {
+  id            String  @id @default(cuid())
+  weekId        String
+  siteId        String
+  visitDay      Int?
+  inspectorName String?
+  note          String?
+  lastSaveId    String?
+  week          Week    @relation(fields: [weekId], references: [id], onDelete: Cascade)
+  site          Site    @relation(fields: [siteId], references: [id])
+
+  @@unique([weekId, siteId])
+}
+
+model SaveEvent {
+  id            String   @id @default(cuid())
+  weekId        String
+  inspectorName String
+  savedAt       DateTime @default(now())
+  cabinsChanged Int
+  summary       String
+  week          Week     @relation(fields: [weekId], references: [id], onDelete: Cascade)
+}
